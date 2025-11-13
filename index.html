@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website - Easy Tutorials</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/de1b14e18a.js" crossorigin="anonymous"></script>
+    <!-- Favicon -->
+    <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body class="home-page">
+    
+ 
+     <!----------------Audio  ------------------>   
+     <button id="playButton"> <i class="fa-solid fa-volume-high"></i> <!-- Sound icon --></button>
+     <audio id="audioPlayer" src="audio.mp3" preload="auto" loop></audio>
+      
+    
+    
+    <section id="header">
+        <div class="container">
+           
+     <!----------------Desktop Navigation Bar ------------------>       
+            <nav>
+                <div class="logo">Amisha</div>
+                <ul class="sidemenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skill">Skills</a></li>
+                    <li><a href="table.html">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+
+
+            <!----------------- Mobile Side Menu ------------------->
+<div class="sidemenu" style="display: none;">
+    <button onclick="closemenu()">Close</button>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>   
+    
+            <!-- Flexbox Container -->
+            <div class="header-content">
+                <!-- Text Section -->
+                <div class="section-text">
+                    <p class="section-text-p1">Hello, I'm</p>
+                    <h1 class="title">Amisha Limbu</h1>
+                    <p class="section-text-p2">Front-End Developer</p>
+    
+                    <div class="btn-group">
+                        <div class="btn-d">Download CV</div>
+                        <div class="btn-c">Contact Info</div>
+                    </div>
+    
+                    <div class="socials-container">
+                        <a href="https://www.linkedin.com/in/amishalimbu/">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/saudenaa">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+<!----------------------------about-------------------------------->
+<section id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="user.png"  alt="User profile picture">
+            </div>
+            <div class="about-col-2">
+                   <h1 class ="about-header">About Me</h1>
+            <p>
+                Hi,I'm Amisha Sauden Limbu, a cybersecurity major at University of Cincinnati.I'm passionate about technology, with a particular interest in research analysis.This portfolio showcase my skills,projects and achievements
+            </p>
+
+
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                <p class="tab-links"  onclick="opentab('education')">Education</p>
+            </div>
+
+
+            <!------------Skills----------->
+            <div class="tab-contents active-tab" id ="skills">
+                <ul>
+                    <li><span>UI/UX</span><br>Figma, Canva </li>
+                    <li><span>Web Development</span><br>HTML, CSS, Java Script, Bootstrap,Wix Studio</li>
+                    <li><span>Graphic Design</span><br>Canva, Topograhy, Layout design</li>
+                </ul>
+            </div>
+
+
+            
+            <!--------------Experience------------>
+            <div class="tab-contents" id="experience">
+                <ul>
+                    <li><span>Social Media Content Manager</span><br>Managed Social Media and made graphic tools and designing  using softwaare like Adoobe , Canva, Meta Business Suit and so on.</li>
+                    <li><span>Public Relationn Coordinator</span><br>Engaged more that 30+ students an arranged guest meeting and bring guest speaker to the event.</li>
+                    <li><span>Math Teacher Assistant</span><br>Taught Secondary Level maths to the rural Area Students in Nepal</li>
+                    <li></li>
+                </ul>
+            </div>
+
+            <!--------------------------Education------------------->
+           <div class="tab-contents" id="education">
+            <ul>
+                <li><span>University Of Cincinnati</span><br>2024-2029<br>Bachelor Of Science in Cybersecurity</li>
+                <li><span>Uniglobe Secondary School</span><br>Business Management and Economics</li>
+                <li><span>Liberty School</span><br></li>
+                <li></li>
+            </ul>
+            
+            </div>
+            
+
+        </div>
+        </div>
+    </div>
+</section>  
+
+
+
+
+<!-----------------------Skill-------------->
+<section id="skill">
+    <div class="container">
+       <div class="skill-header"> 
+          <h1 class ="sub-title">My Skills</h1>
+       </div> 
+        <div class="skill-list">
+
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+                <p>
+                    I can create and design website using html,css,Js , Bootstap, Wix Studio </p>
+                <a href="#">learn more</a>
+            </div>
+
+
+            <div>
+                <i class="fa-solid fa-crop"></i>
+                <h2>UI/UX Design</h2>
+                <p>
+                    Skilled in user-centered design and Figma for prototyping, creating intuitive, responsive layouts that enhance usability across devices. </p>
+                <a href="#">learn more</a>
+            </div>
+
+
+
+            <div>
+                <i class="fa-solid fa-chart-simple"></i>
+                <h2>Graphic Design</h2>
+                <p>
+                    Skilled in Figma and Canva, with strengths in layout, typography, and color for creating clear, engaging visuals.  </p>
+                <a href="#">learn more</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!---------project----------------->
+<section id="Project">
+    <div class="container">
+        <div class="project-header">
+          <h1 class ="sub-title">My Project</h1>
+          <h2>Here are some of the projects I've worked on.</h2>
+        </div>  
+            <section class="projects">
+                <div class="project-card">
+                    <img src="gpst.jpg" alt="Project mage " class="project-image">
+                    <h2>Green Pasture Stable and Training</h2>
+                    <p>A clean and responsive website designed for a stable and training facility.</p>
+                    <a href="https://amishasauden85.wixstudio.com/my-site-2" class="project-link" target="_blank">View Project</a>
+                </div>
+    
+                <div class="project-card">
+                    <img src="emoji.png" alt="Project mage " class="project-image">
+                    <h2>Emoji Guessing Game</h2>
+                    <p>A fun and interactive guessing game using JavaScript and emojis.</p>
+                    <a href="emoji.html" class="project-link" target="_blank">Play Game</a>
+                </div>
+    
+                <div class="project-card">
+                    <img src="gallery.jpg" alt="Project mage " class="project-image">
+                    <h2>Photo Galleries</h2>
+                    <p>A visually stunning gallery showcasing various images in a responsive grid.</p>
+                    <a href="#" class="project-link" target="_blank">View Gallery</a>
+                </div>
+            </section>
+          <!-- "Show More" Button -->   
+            <div class="show-more-container">
+                <a href="table.html" class="show-more-button">Show More</a>
+            </div>
+
+    </div>
+</section>
+
+
+
+<!----------------contact--------------->
+<!-- Contact Section -->
+<section id="contact">
+    <div class="contact-header">
+        <h1 class ="sub-title">Contact Me</h1>  
+        <h2>I'd love to hear from you</h2>
+    </div>
+
+    <div class="contact-container">
+        <!-- Contact Info with Icons -->
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+15133072996">+1 513-307296</a>  
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:saudenaa@mail.uc.edu">saudenaa@mail.uc.edu</a>
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <a href="#" class="hover-effect">Cincinnati, OH</a>
+            </div>
+            
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <form>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="social-links">
+            <h3>Follow Me</h3>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/amishalimbu/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/saudenaa" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://www.pinterest.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-pinterest"></i>
+                </a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    
+      <script src="index.js"></script>
+      <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+      <div id="trail-container"></div>
+      
+
+      <div class="paperOverlay"></div>
+
+
+      <footer>
+        <div class="footer-container">
+            <div class="social-section">
+                <a href="#!" class="social-link facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#!" class="social-link twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#!" class="social-link google"><i class="fab fa-google"></i></a>
+                <a href="#!" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#!" class="social-link linkedin"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#!" class="social-link github"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="footer-copyright">
+                <p>© 2024 Copyright: <a href="https://yourwebsite.com" class="footer-link">Amisha Limbu</a></p>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+
+</html>
